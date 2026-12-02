@@ -1,0 +1,11 @@
+# Uploaded files are re-encoded JPEGs. Never execute anything here.
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>
+<IfModule mod_php8.c>
+  php_flag engine off
+</IfModule>
+<FilesMatch "\.(php|phtml|phar|html?)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

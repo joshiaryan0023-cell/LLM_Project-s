@@ -1,0 +1,12 @@
+# Upload limits when running under Apache + mod_php (XAMPP/WAMP). 5 files x 5 MB + overhead.
+<IfModule mod_php.c>
+  php_value upload_max_filesize 6M
+  php_value post_max_size 30M
+  php_value max_file_uploads 10
+</IfModule>
+<IfModule mod_php8.c>
+  php_value upload_max_filesize 6M
+  php_value post_max_size 30M
+  php_value max_file_uploads 10
+</IfModule>
+Options -Indexes
